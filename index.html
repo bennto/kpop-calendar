@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Plano Calendar</h1>
+            <div class="name-input">
+                <input type="text" id="userName" placeholder="Enter your name" />
+                <button id="saveName">Save</button>
+            </div>
+            <div id="welcomeMessage" class="welcome hidden"></div>
+        </header>
+
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <button id="prevMonth">&lt;</button>
+                <h2 id="monthYear"></h2>
+                <button id="nextMonth">&gt;</button>
+            </div>
+
+            <div class="calendar-grid">
+                <div class="day-header">Sun</div>
+                <div class="day-header">Mon</div>
+                <div class="day-header">Tue</div>
+                <div class="day-header">Wed</div>
+                <div class="day-header">Thu</div>
+                <div class="day-header">Fri</div>
+                <div class="day-header">Sat</div>
+                <div id="calendarDays" class="days-grid"></div>
+            </div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color plano"></div>
+                <span>In Plano</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color not-plano"></div>
+                <span>Not in Plano</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color unset"></div>
+                <span>Not set</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
